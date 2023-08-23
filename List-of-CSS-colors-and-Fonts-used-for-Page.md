@@ -1,7 +1,7 @@
 # Login and Registration Components
 
 ## Background
-![Background Image](https://bgjar.com/curve-line)
+[Image Link](https://bgjar.com/curve-line)
 
 ## Font
 Font-family: 'Quicksand', sans-serif;
