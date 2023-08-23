@@ -1,3 +1,3 @@
 Welcome to the learnlaunchnexus wiki!
 
-[Database ERD](full-URL-of-wiki-page)
+[Database ERD](https://github.com/gschool-blue-ocean/learnlaunchnexus/wiki/ERD)
